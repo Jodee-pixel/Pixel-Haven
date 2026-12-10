@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Pixel Haven HTML preview</title>
+  <!-- Base points to the main project so CSS, JS and images are shared with PHP. -->
+  <base href="../">
+  <script>try { document.documentElement.dataset.bsTheme = localStorage.getItem('pixel-theme') === 'light' ? 'light' : 'dark'; } catch (e) {}</script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/preview.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="html/home.html#main">Skip to content</a>
+<header class="site-header"><nav class="shell nav-wrap" aria-label="Main navigation">
+  <a class="brand" href="html/home.html"><span class="brand-mark" aria-hidden="true">▦</span> Pixel<span class="accent">Haven</span></a>
+  <button class="menu-toggle icon-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu" title="Open navigation menu">☰</button>
+  <div class="nav-links" id="nav-links"><a href="html/index.html">Login / Register</a><a href="html/home.html" aria-current="page">Home</a><a href="html/products.html">Shop</a><a href="html/cart.html">Cart</a><a href="html/contact.html">Contact</a><button class="icon-button" type="button" id="theme-toggle" title="Switch light or dark mode" aria-label="Switch light or dark mode">☀</button></div>
+</nav></header>
+<main id="main" class="shell main-content">
+  <p class="notice" role="note">HTML design preview · Sample data only. Use the PHP version in XAMPP for real accounts, messages and database changes.</p>
+  <!-- Edit page content below. -->
+<section class="hero" aria-label="Featured promotions">
+  <div class="hero-copy"><span class="eyebrow">YOUR TECH. FOR YOUR TOMORROW</span><p class="muted">Hi, Guest!</p><h1 id="hero-title">Upgrade your<br><span class="gradient-text">digital life.</span></h1><p id="hero-description">Explore powerful laptops, immersive gaming gear and everyday essentials.</p><a class="primary-button" href="html/products.html">Explore the store →</a><div class="slide-controls" aria-label="Promotional slides"><button type="button" data-slide="0" aria-label="Slide 1" aria-pressed="true" title="Show promotion 1"></button><button type="button" data-slide="1" aria-label="Slide 2" aria-pressed="false" title="Show promotion 2"></button><button type="button" data-slide="2" aria-label="Slide 3" aria-pressed="false" title="Show promotion 3"></button></div></div>
+  <img id="hero-image" src="images/hero.svg" alt="Laptop, headphones and smartphone on a glowing background">
+</section>
+<section class="section"><div class="section-heading"><div><span class="eyebrow">FIND YOUR NEXT UPGRADE</span><h2>Shop by category</h2></div><a href="html/products.html">View all →</a></div><div class="category-grid">
+<a class="category-card" href="html/products.html?category=Laptops"><img src="images/laptop.svg" alt="" loading="lazy"><strong>Laptops</strong></a>
+<a class="category-card" href="html/products.html?category=Computers"><img src="images/computer.svg" alt="" loading="lazy"><strong>Computers</strong></a>
+<a class="category-card" href="html/products.html?category=Phones"><img src="images/phone.svg" alt="" loading="lazy"><strong>Phones</strong></a>
+<a class="category-card" href="html/products.html?category=Gaming"><img src="images/gaming.svg" alt="" loading="lazy"><strong>Gaming</strong></a>
+<a class="category-card" href="html/products.html?category=Audio"><img src="images/audio.svg" alt="" loading="lazy"><strong>Audio</strong></a>
+<a class="category-card" href="html/products.html?category=Accessories"><img src="images/accessories.svg" alt="" loading="lazy"><strong>Accessories</strong></a>
+</div></section>
+<section class="section"><div class="section-heading"><div><span class="eyebrow">LATEST PICKS</span><h2>Featured products</h2></div><a href="html/products.html">Browse all →</a></div><div class="product-grid"><article class="product-card" data-product data-name="pulse wireless mouse an ergonomic wireless mouse with adjustable sensitivity." data-category="Accessories"><div class="product-image"><img src="images/accessories.svg" alt="Illustration of Accessories" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Accessories</span><h3>Pulse Wireless Mouse</h3><p class="muted">An ergonomic wireless mouse with adjustable sensitivity.</p><div class="product-bottom"><strong>EC$85.00</strong><a class="outline-button" href="html/contact.html?product=Pulse%20Wireless%20Mouse" title="Ask about this product">Inquire →</a></div></div></article>
+<article class="product-card" data-product data-name="echo wireless headset wireless over-ear headphones for music and gaming." data-category="Audio"><div class="product-image"><img src="images/audio.svg" alt="Illustration of Audio" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Audio</span><h3>Echo Wireless Headset</h3><p class="muted">Wireless over-ear headphones for music and gaming.</p><div class="product-bottom"><strong>EC$189.00</strong><a class="outline-button" href="html/contact.html?product=Echo%20Wireless%20Headset" title="Ask about this product">Inquire →</a></div></div></article>
+<article class="product-card" data-product data-name="glitch rgb keyboard mechanical keys and customizable lighting." data-category="Gaming"><div class="product-image"><img src="images/gaming.svg" alt="Illustration of Gaming" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Gaming</span><h3>Glitch RGB Keyboard</h3><p class="muted">Mechanical keys and customizable lighting.</p><div class="product-bottom"><strong>EC$249.00</strong><a class="outline-button" href="html/contact.html?product=Glitch%20RGB%20Keyboard" title="Ask about this product">Inquire →</a></div></div></article></div></section>
+<section class="benefits"><div><strong>Quality gear</strong><p>Technology for work, play and everyday life.</p></div><div><strong>Local focus</strong><p>Designed for customers across Grenada.</p></div><div><strong>We're here to help</strong><p><a href="html/contact.html">Send us a message.</a></p></div></section>
+
+  <p id="preview-status" role="status" class="notice" hidden></p>
+</main>
+<footer class="site-footer"><div class="shell footer-row"><div><strong>Pixel Haven</strong><p>Your digital upgrade starts here.</p></div><div><p>Grenada · Fictional student project</p><p>&copy; 2026 Pixel Haven</p></div></div></footer>
+</body>
+</html>

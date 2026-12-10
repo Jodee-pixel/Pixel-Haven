@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Pixel Haven HTML preview</title>
+  <!-- Base points to the main project so CSS, JS and images are shared with PHP. -->
+  <base href="../">
+  <script>try { document.documentElement.dataset.bsTheme = localStorage.getItem('pixel-theme') === 'light' ? 'light' : 'dark'; } catch (e) {}</script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/preview.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="html/products.html#main">Skip to content</a>
+<header class="site-header"><nav class="shell nav-wrap" aria-label="Main navigation">
+  <a class="brand" href="html/home.html"><span class="brand-mark" aria-hidden="true">▦</span> Pixel<span class="accent">Haven</span></a>
+  <button class="menu-toggle icon-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu" title="Open navigation menu">☰</button>
+  <div class="nav-links" id="nav-links"><a href="html/index.html">Login / Register</a><a href="html/home.html">Home</a><a href="html/products.html" aria-current="page">Shop</a><a href="html/cart.html">Cart</a><a href="html/contact.html">Contact</a><button class="icon-button" type="button" id="theme-toggle" title="Switch light or dark mode" aria-label="Switch light or dark mode">☀</button></div>
+</nav></header>
+<main id="main" class="shell main-content">
+  <p class="notice" role="note">HTML design preview · Sample data only. Use the PHP version in XAMPP for real accounts, messages and database changes.</p>
+  <!-- Edit page content below. -->
+<section class="page-heading"><span class="eyebrow">THE PIXEL HAVEN COLLECTION</span><h1>Find your next upgrade.</h1><p class="muted">Browse technology for every part of your life.</p></section>
+<div class="panel filters"><div><label for="search">Search products</label><input id="search" type="search" placeholder="Search laptops, headphones..." ></div><div><label for="category">Category</label><select id="category"><option value="">All categories</option><option value="Laptops">Laptops</option><option value="Computers">Computers</option><option value="Phones">Phones</option><option value="Gaming">Gaming</option><option value="Audio">Audio</option><option value="Accessories">Accessories</option></select></div></div>
+<p id="product-count" role="status" class="muted mt-3">6 products</p><div class="product-grid"><article class="product-card" data-product data-name="pulse wireless mouse an ergonomic wireless mouse with adjustable sensitivity." data-category="Accessories"><div class="product-image"><img src="images/accessories.svg" alt="Illustration of Accessories" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Accessories</span><h3>Pulse Wireless Mouse</h3><p class="muted">An ergonomic wireless mouse with adjustable sensitivity.</p><div class="product-bottom"><strong>EC$85.00</strong><a class="outline-button" href="html/contact.html?product=Pulse%20Wireless%20Mouse" title="Ask about this product">Inquire →</a></div></div></article>
+<article class="product-card" data-product data-name="echo wireless headset wireless over-ear headphones for music and gaming." data-category="Audio"><div class="product-image"><img src="images/audio.svg" alt="Illustration of Audio" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Audio</span><h3>Echo Wireless Headset</h3><p class="muted">Wireless over-ear headphones for music and gaming.</p><div class="product-bottom"><strong>EC$189.00</strong><a class="outline-button" href="html/contact.html?product=Echo%20Wireless%20Headset" title="Ask about this product">Inquire →</a></div></div></article>
+<article class="product-card" data-product data-name="glitch rgb keyboard mechanical keys and customizable lighting." data-category="Gaming"><div class="product-image"><img src="images/gaming.svg" alt="Illustration of Gaming" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Gaming</span><h3>Glitch RGB Keyboard</h3><p class="muted">Mechanical keys and customizable lighting.</p><div class="product-bottom"><strong>EC$249.00</strong><a class="outline-button" href="html/contact.html?product=Glitch%20RGB%20Keyboard" title="Ask about this product">Inquire →</a></div></div></article>
+<article class="product-card" data-product data-name="orbit x smartphone a sleek smartphone with a bright display and fast performance." data-category="Phones"><div class="product-image"><img src="images/phone.svg" alt="Illustration of Phones" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Phones</span><h3>Orbit X Smartphone</h3><p class="muted">A sleek smartphone with a bright display and fast performance.</p><div class="product-bottom"><strong>EC$1,299.00</strong><a class="outline-button" href="html/contact.html?product=Orbit%20X%20Smartphone" title="Ask about this product">Inquire →</a></div></div></article>
+<article class="product-card" data-product data-name="pixel core desktop a performance desktop for productivity and gaming." data-category="Computers"><div class="product-image"><img src="images/computer.svg" alt="Illustration of Computers" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Computers</span><h3>Pixel Core Desktop</h3><p class="muted">A performance desktop for productivity and gaming.</p><div class="product-bottom"><strong>EC$3,299.00</strong><a class="outline-button" href="html/contact.html?product=Pixel%20Core%20Desktop" title="Ask about this product">Inquire →</a></div></div></article>
+<article class="product-card" data-product data-name="novabook pro 14 a lightweight laptop for school, work and creative projects." data-category="Laptops"><div class="product-image"><img src="images/laptop.svg" alt="Illustration of Laptops" loading="lazy"><span class="stock-label">In stock</span></div><div class="product-body"><span class="eyebrow">Laptops</span><h3>NovaBook Pro 14</h3><p class="muted">A lightweight laptop for school, work and creative projects.</p><div class="product-bottom"><strong>EC$2,499.00</strong><a class="outline-button" href="html/contact.html?product=NovaBook%20Pro%2014" title="Ask about this product">Inquire →</a></div></div></article></div><p id="no-products" hidden>No products match your search.</p>
+<noscript><p>Enable JavaScript to use search and category filtering.</p></noscript>
+
+  <p id="preview-status" role="status" class="notice" hidden></p>
+</main>
+<footer class="site-footer"><div class="shell footer-row"><div><strong>Pixel Haven</strong><p>Your digital upgrade starts here.</p></div><div><p>Grenada · Fictional student project</p><p>&copy; 2026 Pixel Haven</p></div></div></footer>
+</body>
+</html>
