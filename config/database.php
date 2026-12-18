@@ -9,10 +9,10 @@ function pixel_haven_database(): PDO
         return $database;
     }
 
-    $host = getenv('PIXEL_HAVEN_DB_HOST') ?: '127.0.0.1';
-    $port = getenv('PIXEL_HAVEN_DB_PORT') ?: '3306';
-    $name = getenv('PIXEL_HAVEN_DB_NAME') ?: 'pixel_haven';
-    $user = getenv('PIXEL_HAVEN_DB_USER') ?: 'root';
+    $host = getenv('PIXEL_HAVEN_DB_HOST') ?: 'finalproject1-janaegreenidge407-c9bb.c.aivencloud.com';
+    $port = getenv('PIXEL_HAVEN_DB_PORT') ?: '18960';
+    $name = getenv('PIXEL_HAVEN_DB_NAME') ?: 'Pixel_Haven';
+    $user = getenv('PIXEL_HAVEN_DB_USER') ?: 'avnadmin';
     $password = getenv('PIXEL_HAVEN_DB_PASSWORD') ?: '';
 
     $database = new PDO(
