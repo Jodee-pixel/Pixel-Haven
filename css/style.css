@@ -416,7 +416,7 @@ label,
 .hero img {
   width: 100%;
   max-height: 390px;
-  object-fit: contain;
+  object-fit: cover;
   filter: drop-shadow(0 18px 22px #0002);
   animation: image-arrive .7s ease both;
 }
@@ -488,7 +488,8 @@ label,
 .category-card img {
   width: 92px;
   height: 82px;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: 6px;
 }
 
 .product-grid,
@@ -525,9 +526,9 @@ label,
 }
 
 .product-image img {
-  width: 80%;
-  height: 85%;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   transition: transform .3s ease;
 }
 
@@ -599,8 +600,10 @@ label,
 }
 
 .auth-art img {
+  width: 100%;
   max-height: 260px;
   margin: auto;
+  object-fit: cover;
   filter: drop-shadow(0 18px 26px #0003);
 }
 
@@ -813,7 +816,7 @@ label,
   height: 110px;
   border-radius: 4px;
   background: var(--raised);
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .cart-item form {

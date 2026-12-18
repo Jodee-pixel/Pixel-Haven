@@ -34,7 +34,9 @@ const menu = document.querySelector('.menu-toggle');
 
 if (menu) {
   menu.addEventListener('click', () => {
-    const open = document.querySelector('#nav-links').classList.toggle('open');
+    const navigation = document.querySelector('#nav-links');
+    if (!navigation) return;
+    const open = navigation.classList.toggle('open');
     menu.setAttribute('aria-expanded', String(open));
     menu.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
     menu.title = open ? 'Close navigation menu' : 'Open navigation menu';
@@ -44,6 +46,7 @@ if (menu) {
 document.querySelectorAll('.password-toggle').forEach(button => {
   button.addEventListener('click', () => {
     const input = document.getElementById(button.dataset.target);
+    if (!input) return;
     const show = input.type === 'password';
 
     input.type = show ? 'text' : 'password';
@@ -106,13 +109,15 @@ if (registration) {
   const password = registration.querySelector('#password');
   const confirm = registration.querySelector('#confirm');
 
-  const validate = () => {
-    const mismatch = confirm.value !== password.value;
-    confirm.setCustomValidity(mismatch ? 'Passwords must match.' : '');
-  };
+  if (password && confirm) {
+    const validate = () => {
+      const mismatch = confirm.value !== password.value;
+      confirm.setCustomValidity(mismatch ? 'Passwords must match.' : '');
+    };
 
-  password.addEventListener('input', validate);
-  confirm.addEventListener('input', validate);
+    password.addEventListener('input', validate);
+    confirm.addEventListener('input', validate);
+  }
 }
 
 // Live product search and category filter.
@@ -127,7 +132,7 @@ if (search && category) {
     const query = search.value.trim().toLowerCase();
 
     cards.forEach(card => {
-      const matchesSearch = card.dataset.name.includes(query);
+      const matchesSearch = (card.dataset.name || '').toLowerCase().includes(query);
       const matchesCategory = !category.value || card.dataset.category === category.value;
       const match = matchesSearch && matchesCategory;
 
@@ -137,9 +142,10 @@ if (search && category) {
       }
     });
 
-    document.querySelector('#product-count').textContent =
-      `${count} product${count === 1 ? '' : 's'}`;
-    document.querySelector('#no-products').hidden = count !== 0;
+    const countLabel = document.querySelector('#product-count');
+    const emptyLabel = document.querySelector('#no-products');
+    if (countLabel) countLabel.textContent = `${count} product${count === 1 ? '' : 's'}`;
+    if (emptyLabel) emptyLabel.hidden = count !== 0;
   };
 
   search.addEventListener('input', filter);
@@ -153,38 +159,41 @@ const slides = [
     'Upgrade your',
     'digital life.',
     'Explore powerful laptops, immersive gaming gear and everyday essentials.',
-    '../images/hero.svg',
+    'images/hero.jpg',
     'Laptop, headphones and smartphone',
   ],
   [
     'Play beyond',
     'the limits.',
     'Discover gaming keyboards, headsets and accessories.',
-    '../images/gaming.svg',
+    'images/gaming.jpg',
     'RGB gaming keyboard',
   ],
   [
     'Work smarter.',
     'Create more.',
     'Find technology for study, work and creative projects.',
-    '../images/laptop.svg',
+    'images/laptop.jpg',
     'Laptop computer',
   ],
 ];
 
 document.querySelectorAll('[data-slide]').forEach(button => {
   button.addEventListener('click', () => {
-    const slide = slides[Number(button.dataset.slide)];
+    const slideIndex = Number(button.dataset.slide);
+    const slide = slides[slideIndex];
     const title = document.querySelector('#hero-title');
+    const description = document.querySelector('#hero-description');
+    const image = document.querySelector('#hero-image');
+    if (!slide || !title || !description || !image) return;
     const span = document.createElement('span');
 
     span.className = 'gradient-text';
     span.textContent = slide[1];
     title.replaceChildren(document.createTextNode(slide[0]), document.createElement('br'), span);
 
-    document.querySelector('#hero-description').textContent = slide[2];
+    description.textContent = slide[2];
 
-    const image = document.querySelector('#hero-image');
     image.src = slide[3];
     image.alt = slide[4];
 
@@ -198,8 +207,8 @@ const message = document.querySelector('#message');
 
 if (message) {
   const count = () => {
-    document.querySelector('#message-count').textContent =
-      `${message.value.length} / 2000 characters`;
+    const counter = document.querySelector('#message-count');
+    if (counter) counter.textContent = `${message.value.length} / 2000 characters`;
   };
 
   message.addEventListener('input', count);
