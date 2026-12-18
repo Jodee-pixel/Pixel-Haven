@@ -12,7 +12,7 @@ The preview demonstrates:
 - Light and dark themes
 - Mobile navigation
 
-This repository does not currently contain a PHP backend or database connection. The MySQL file is a sample schema only.
+The PHP application in `index.php` connects to MySQL with PDO. The catalogue is loaded from the `products` table, account registration/login uses the `users` table, and contact submissions are stored in `messages`.
 
 ## Run the HTML previews
 
@@ -60,7 +60,9 @@ To import it in XAMPP:
 
 Import only once if you want to avoid reinserting the sample product rows.
 
-The current previews do not connect to this database.
+Open `http://localhost/Pixel-Haven/index.php?page=home` for the database-backed PHP application. The default local connection uses `127.0.0.1:3306`, database `pixel_haven`, user `root`, and an empty password. Override these values with `PIXEL_HAVEN_DB_HOST`, `PIXEL_HAVEN_DB_PORT`, `PIXEL_HAVEN_DB_NAME`, `PIXEL_HAVEN_DB_USER`, and `PIXEL_HAVEN_DB_PASSWORD` environment variables when needed.
+
+The `html/*.html` files remain static previews and do not connect to the database.
 
 ## Test checklist
 

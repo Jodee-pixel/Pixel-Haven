@@ -34,3 +34,7 @@ INSERT IGNORE INTO products (id,name,category,description,price,stock) VALUES
 (4,'Glitch RGB Keyboard','Gaming','Mechanical keys and customizable lighting.',249.00,15),
 (5,'Echo Wireless Headset','Audio','Wireless over-ear headphones for music and gaming.',189.00,10),
 (6,'Pulse Wireless Mouse','Accessories','An ergonomic wireless mouse with adjustable sensitivity.',85.00,20);
+
+-- Contact-message fallback account. Password is for demonstration only.
+INSERT IGNORE INTO users (id,name,email,password_hash,role) VALUES
+(1,'Demo customer','demo@pixelhaven.local','$2y$10$KwKiJSpNgVajOvkYPE2qC.vkv9dXFI0EMct2Zhc2eh2ci.hS.ghv2','customer');
